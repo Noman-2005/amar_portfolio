@@ -46,4 +46,13 @@ export const PROJECTS = [
     href: 'https://issb-assessor.vercel.app/',
     featured: true,
   },
+  {
+    title: 'CASIO fx-991EX',
+    desc: 'An offline-ready scientific calculator web app (PWA) emulating the ClassWiz fx-991EX with equation solvers, base-n conversions, and custom math functions.',
+    tags: ['React', 'Vite', 'PWA', 'Vercel'],
+    emoji: '🧮',
+    accent: 'var(--violet)',
+    href: 'https://fx991ex.vercel.app/',
+    featured: true,
+  },
 ]
